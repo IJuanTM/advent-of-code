@@ -1,0 +1,34 @@
+[project]
+name = "aoc"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "advent-of-code-data>=2.2.1",
+    "networkx>=3.7",
+    "numpy>=2.5.5",
+    "regex>=2026.11.30",
+    "z3-solver>=5.4.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "ruff>=0.17.6",
+    "types-networkx>=3.6.1.20261126",
+    "types-regex>=2026.11.30.20261201",
+]
+
+[tool.ruff]
+line-length = 120
+cache-dir = "~/.cache/aoc/ruff"
+
+[tool.mypy]
+files = ["."]
+exclude = ['^\.venv/']
+explicit_package_bases = true
+disallow_untyped_defs = true
+cache_dir = "~/.cache/aoc/mypy"
+
+[[tool.mypy.overrides]]
+module = ["z3", "z3.*"]
+ignore_missing_imports = true

@@ -1,1 +1,23 @@
-.vscode
+# Puzzle inputs
+inputs/
+input.txt
+
+# Python
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+.venv/
+
+# .NET
+bin/
+obj/
+*.user
+*.DotSettings.user
+
+# IDE files
+.idea/
+.vs/
+.vscode/
+
+# AI tools
+.claude/
